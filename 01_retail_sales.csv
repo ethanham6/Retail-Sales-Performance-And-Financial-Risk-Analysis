@@ -1,0 +1,501 @@
+order_id,order_date,customer_id,product_name,product_category,quantity,unit_price,unit_cost,discount_percent,payment_method,store_location
+261,2025-07-02,1013,Desk Chair,Furniture,3,159.00,95.00,0,Credit Card,Greensboro
+4,2025-11-29,1140,Water Bottle,Accessories,4,19.00,8.00,0,Mobile Payment,Greensboro
+410,2025-12-03,1091,Keyboard,Electronics,2,49.00,23.00,15,Credit Card,Asheville
+235,2025-07-05,1005,Pen Set,Office Supplies,3,9.00,3.00,0,Debit Card,Raleigh
+145,2025-06-02,1149,Desk Chair,Furniture,4,159.00,95.00,20,,Asheville
+370,2025-12-02,1087,Pen Set,Office Supplies,3,9.00,3.00,20,Mobile Payment,Asheville
+284,2025-11-17,1078,Headphones,Electronics,5,59.00,28.00,10,Credit Card,Raleigh
+259,2025-04-14,1012,Desk Chair,Furniture,2,159.00,95.00,0,Cash,Greensboro
+131,2025-06-15,1065,Water Bottle,Accessories,1,19.00,8.00,0,Debit Card,Charlotte
+218,2025-06-23,1057,Water Bottle,Accessories,3,19.00,8.00,20,Debit Card,Charlotte
+226,2025-02-16,1130,Backpack,Accessories,4,39.00,18.00,5,Credit Card,Asheville
+244,2025-02-12,1042,Desk Chair,Furniture,3,159.00,95.00,5,Debit Card,Asheville
+132,2025-05-18,1148,Backpack,Accessories,1,39.00,18.00,20,Debit Card,Asheville
+33,2025-04-08,1025,Bookshelf,Furniture,1,119.00,70.00,15,Mobile Payment,Greensboro
+369,2025-04-11,1085,Headphones,Electronics,2,59.00,28.00,5,Debit Card,Asheville
+483,2025-06-13,1070,Water Bottle,Accessories,1,19.00,8.00,10,Cash,Charlotte
+84,2025-03-20,1055,Water Bottle,Accessories,1,19.00,8.00,5,Mobile Payment,Greensboro
+265,2025-06-17,1076,Monitor,Electronics,3,189.00,115.00,5,Mobile Payment,Raleigh
+109,2025-05-04,1122,Pen Set,Office Supplies,4,9.00,3.00,5,Credit Card,Charlotte
+146,2025-09-05,1089,Pen Set,Office Supplies,3,9.00,3.00,10,Mobile Payment,Asheville
+339,2025-06-17,1134,Headphones,Electronics,4,59.00,28.00,0,Debit Card,Asheville
+2,2025-02-22,1140,Water Bottle,Accessories,1,19.00,8.00,10,Mobile Payment,Charlotte
+186,2025-07-03,1061,Laptop,Electronics,5,799.00,530.00,0,Credit Card,Raleigh
+221,2025-03-30,1040,Keyboard,Electronics,1,49.00,23.00,0,Mobile Payment,Asheville
+281,2025-11-24,1047,Pen Set,Office Supplies,2,9.00,3.00,5,Credit Card,Charlotte
+117,2025-03-06,1126,Water Bottle,Accessories,1,19.00,8.00,20,Credit Card,Greensboro
+119,2025-02-28,1017,Notebook,Office Supplies,4,6.00,2.00,5,Credit Card,Charlotte
+269,2025-02-04,1061,Headphones,Electronics,3,59.00,28.00,0,Mobile Payment,Charlotte
+130,2025-10-04,1127,Pen Set,Office Supplies,4,9.00,3.00,0,Credit Card,Asheville
+485,2025-08-27,1073,Monitor,Electronics,3,189.00,115.00,0,Credit Card,Asheville
+248,2025-01-20,1074,Headphones,Electronics,4,59.00,28.00,15,Debit Card,Asheville
+240,2025-05-26,1115,Printer Paper,Office Supplies,2,12.00,6.00,10,Debit Card,Greensboro
+490,2025-09-09,1016,Bookshelf,Furniture,2,119.00,70.00,15,Cash,Charlotte
+379,2025-05-05,1058,Printer Paper,Office Supplies,3,12.00,6.00,15,Credit Card,Charlotte
+171,2025-12-12,1102,Backpack,Accessories,5,39.00,18.00,0,Credit Card,Asheville
+78,2025-04-01,1133,Keyboard,Electronics,4,49.00,23.00,0,Debit Card,Charlotte
+243,2025-01-27,1124,Desk Chair,Furniture,3,159.00,95.00,10,Credit Card,Charlotte
+267,2025-11-24,1015,Desk Chair,Furniture,1,159.00,95.00,15,Mobile Payment,Greensboro
+349,2025-04-07,1029,Desk Chair,Furniture,1,159.00,95.00,20,Mobile Payment,Charlotte
+442,2025-05-17,1132,Printer Paper,Office Supplies,1,12.00,6.00,0,Mobile Payment,Charlotte
+230,2025-05-25,1100,Desk,Furniture,4,229.00,140.00,20,Cash,Charlotte
+310,2025-08-14,1081,Laptop,Electronics,4,799.00,530.00,0,Mobile Payment,Raleigh
+162,2025-04-12,1099,Desk Chair,Furniture,4,159.00,95.00,0,Debit Card,Asheville
+149,2025-03-06,1129,Laptop,Electronics,5,799.00,530.00,0,Credit Card,Asheville
+46,2025-12-09,1081, Keyboard,Electronics,2,49.00,23.00,0,Mobile Payment,Raleigh
+489,2025-01-01,1097,Desk,Furniture,3,229.00,140.00,0,Debit Card,Raleigh
+37,2025-10-09,1026,Notebook,Office Supplies,1,6.00,2.00,15,Credit Card,Charlotte
+451,2025-03-22,1113,Monitor,Electronics,4,189.00,115.00,0,Mobile Payment,Raleigh
+367,2025-07-09,1081,Keyboard,Electronics,4,49.00,23.00,0,Debit Card,Raleigh
+271,2025-03-12,1136,Printer Paper,Office Supplies,3,12.00,6.00,5,Cash,Greensboro
+276,2025-03-22,1045,Desk Chair,Furniture,3,159.00,95.00,10,Debit Card,Charlotte
+385,2025-03-25,1145,Desk Chair,Furniture,2,159.00,95.00,10,Mobile Payment,Greensboro
+83,2025-10-04,1021,Desk,Furniture,2,229.00,140.00,0,Debit Card,Asheville
+444,2025-12-13,1101,Keyboard,Electronics,4,49.00,23.00,0,Cash,Asheville
+388,2025-11-21,1070,Laptop,Electronics,4,799.00,530.00,5,Debit Card,Greensboro
+314,2025-05-07,1072,Keyboard,Electronics,5,49.00,23.00,0,Debit Card,Greensboro
+179,2025-07-09,1056,Water Bottle,Accessories,4,19.00,8.00,5,Debit Card,Greensboro
+233,2025-12-02,1101,Desk Chair,Furniture,2,159.00,95.00,10,Credit Card,Greensboro
+180,2025-12-18,1095,Monitor,Electronics,5,189.00,115.00,15,Cash,Charlotte
+189,2025-04-24,1012,Pen Set,Office Supplies,5,9.00,3.00,0,Mobile Payment,Charlotte
+59,2025-04-01,1106,Headphones,Electronics,1,59.00,28.00,0,Cash,Asheville
+406,2025-12-21,1018,Desk Chair,Furniture,4,159.00,95.00,15,Mobile Payment,Raleigh
+364,2025-12-23,1053,Keyboard,Electronics,4,49.00,23.00,0,Cash,Greensboro
+36,2025-08-05,1047,Headphones,Electronics,3,59.00,28.00,5,Debit Card,Charlotte
+273,2025-05-14,1115,Desk Chair,Furniture,2,159.00,95.00,10,Cash,Asheville
+92,2025-06-17,1055,Bookshelf,Furniture,4,119.00,70.00,0,Cash,Asheville
+373,2025-07-31,1036,Laptop,Electronics,2,799.00,530.00,0,Debit Card,Charlotte
+129,2025-03-05,1120,Notebook,Office Supplies,3,6.00,2.00,15,Mobile Payment,Greensboro
+204,2025-10-17,1103,Headphones,Electronics,1,59.00,28.00,0,Credit Card,Charlotte
+236,2025-09-06,1050,Desk,Furniture,2,229.00,140.00,0,Debit Card,Charlotte
+125,2025-12-19,1121,Notebook,Office Supplies,3,6.00,2.00,0,Debit Card,Greensboro
+453,2025-07-04,1065,Backpack,Accessories,1,39.00,18.00,0,Debit Card,Charlotte
+494,2025-05-14,1081,Desk Chair,Furniture,4,159.00,95.00,15,Cash,Greensboro
+56,2025-10-26,1142,Desk,Furniture,2,229.00,140.00,5,Debit Card,Charlotte
+157,2025-05-06,1136,Headphones,Electronics,4,59.00,28.00,10,Debit Card,Raleigh
+251,2025-03-04,1013,Desk Chair,Furniture,2,159.00,95.00,5,Mobile Payment,Charlotte
+374,2025-09-16,1117,Keyboard,Electronics,3,49.00,23.00,0,Mobile Payment,Asheville
+266,2025-08-16,1090,Water Bottle,Accessories,4,19.00,8.00,0,Cash,Asheville
+150,2025-09-27,1117,Monitor,Electronics,1,189.00,115.00,15,Debit Card,Asheville
+66,2025-09-19,1030,Printer Paper,Office Supplies,4,12.00,6.00,10,Debit Card,Greensboro
+411,2025-08-09,1028,Desk,Furniture,1,229.00,140.00,0,Cash,Raleigh
+459,2025-09-29,1145,Monitor,Electronics,1,189.00,115.00,10,Debit Card,Asheville
+454,2025-11-17,1079,Bookshelf,Furniture,2,119.00,70.00,5,Credit Card,Charlotte
+484,2025-12-11,1014,Pen Set,Office Supplies,2,9.00,3.00,0,Credit Card,Asheville
+198,2025-01-31,1144,Pen Set,Office Supplies,5,9.00,3.00,0,Credit Card,Asheville
+391,2025-12-31,1040,Bookshelf,Furniture,4,119.00,70.00,0,Cash,Charlotte
+372,2025-11-25,1016,Pen Set,Office Supplies,5,9.00,3.00,0,Credit Card,Charlotte
+495,2025-05-20,1060,Notebook,Office Supplies,1,6.00,2.00,0,Debit Card,Charlotte
+450,2025-01-25,1012,Backpack,Accessories,1,39.00,18.00,15,Mobile Payment,Charlotte
+65,2025-11-02,1112,Monitor,Electronics,3,189.00,115.00,15,Cash,Asheville
+5,2025-03-23,1109,Laptop,Electronics,3,799.00,530.00,0,Debit Card,Raleigh
+51,2025-02-23,1035,Backpack,Accessories,3,39.00,18.00,0,Credit Card,Raleigh
+462,2025-06-11,1036,Bookshelf,Furniture,2,119.00,70.00,0,Credit Card,Raleigh
+433,2025-02-12,1145,Headphones,Electronics,1,59.00,28.00,20,Debit Card,Greensboro
+477,2025-05-20,1135,Bookshelf,Furniture,1,119.00,70.00,0,Credit Card,Asheville
+296,2025-09-16,1118,Bookshelf,Furniture,2,119.00,70.00,0,Cash,Charlotte
+74,2025-12-11,1080,Keyboard,Electronics,2,49.00,23.00,20,Debit Card,Raleigh
+283,2025-09-23,1073,Desk,Furniture,1,229.00,140.00,0,Debit Card,Greensboro
+376,2025-05-21,1138,Pen Set,Office Supplies,3,9.00,3.00,0,Mobile Payment,Raleigh
+69,2025-06-08,1105,Pen Set,Office Supplies,3,9.00,3.00,5,Cash,Raleigh
+486,2025-07-08,1052,Laptop,Electronics,3,799.00,530.00,10,Cash,Raleigh
+200,2025-10-23,1130,Monitor,Electronics,2,189.00,115.00,0,Mobile Payment,Raleigh
+50,2025-10-06,1078,Notebook,Office Supplies,5,6.00,2.00,20,Credit Card,Greensboro
+308,2025-01-27,1150,Water Bottle,Accessories,4,19.00,8.00,0,Mobile Payment,Raleigh
+375,2025-01-04,1137,Laptop,Electronics,5,799.00,530.00,5,Credit Card,Charlotte
+143,2025-08-22,1142,Keyboard,Electronics,2,49.00,23.00,5,Debit Card,Raleigh
+193,2025-09-29,1076,Printer Paper,Office Supplies,4,12.00,6.00,10,Mobile Payment,Charlotte
+118,2025-09-03,1113,Notebook,Office Supplies,3,6.00,2.00,0,Credit Card,Greensboro
+212,2025-09-12,1111,Laptop,Electronics,2,799.00,530.00,0,Mobile Payment,Raleigh
+381,2025-01-05,1044,Backpack,Accessories,1,39.00,18.00,5,Mobile Payment,Greensboro
+425,2025-07-20,1030,Printer Paper,Office Supplies,3,12.00,6.00,0,Mobile Payment,Raleigh
+378,2025-05-17,1102,Desk,Furniture,1,229.00,140.00,0,Mobile Payment,Asheville
+432,2025-12-17,1126,Bookshelf,Furniture,4,119.00,70.00,15,Mobile Payment,Asheville
+430,2025-05-28,1036,Notebook,Office Supplies,2,6.00,2.00,0,Mobile Payment,Charlotte
+327,2025-04-09,1029,Desk Chair,Furniture,3,159.00,95.00,0,Mobile Payment,Greensboro
+460,2025-04-20,1039,Desk,Furniture,4,229.00,140.00,10,Mobile Payment,Raleigh
+399,2025-05-07,1127,Desk Chair,Furniture,5,159.00,95.00,10,Debit Card,Asheville
+210,2025-04-23,1102,Laptop,Electronics,5,799.00,530.00,0,Credit Card,Raleigh
+288,2025-05-06,1104,Notebook,Office Supplies,3,6.00,2.00,5,Credit Card,Charlotte
+325,2025-05-29,1010,Headphones,Electronics,1,59.00,28.00,0,Credit Card,Greensboro
+363,2025-01-08,1055,Desk Chair,Furniture,2,159.00,95.00,15,Credit Card,Asheville
+35,2025-06-23,1028,Bookshelf,Furniture,2,119.00,70.00,0,Debit Card,Asheville
+280,2025-06-12,1019,Headphones,Electronics,4,59.00,28.00,5,Cash,Raleigh
+474,2025-12-08,1045,Desk Chair,Furniture,1,159.00,95.00,0,Debit Card,Charlotte
+457,2025-02-06,1059,Notebook,Office Supplies,4,6.00,2.00,0,Credit Card,Charlotte
+60,2025-05-08,1069,Backpack,Accessories,2,39.00,18.00,20,Credit Card,Asheville
+292,2025-03-04,1069,Notebook,Office Supplies,4,6.00,2.00,0,Debit Card,Charlotte
+138,2025-07-05,1128,Pen Set,Office Supplies,4,9.00,3.00,20,Credit Card,Raleigh
+333,2025-05-01,1016,Water Bottle,Accessories,1,19.00,8.00,5,Cash,Raleigh
+241,2025-04-10,1095,Notebook,Office Supplies,5,6.00,2.00,5,Mobile Payment,Greensboro
+135,2025-06-18,1106,Headphones,Electronics,4,59.00,28.00,0,Mobile Payment,Charlotte
+458,2025-07-08,1077,Desk,Furniture,2,229.00,140.00,5,Debit Card,Raleigh
+98,2025-10-22,1097,Desk Chair,Furniture,4,159.00,95.00,15,Debit Card,Charlotte
+95,2025-01-11,1040,Keyboard,Electronics,2,49.00,23.00,0,Mobile Payment,Charlotte
+480,2025-09-18,1001,Water Bottle,Accessories,1,19.00,8.00,20,Credit Card,Raleigh
+100,2025-01-22,1089,Printer Paper,Office Supplies,5,12.00,6.00,5,Cash,Charlotte
+190,2025-09-03,1103,Laptop,Electronics,4,799.00,530.00,15,Credit Card,Asheville
+169,2025-09-14,1070,Pen Set,Office Supplies,2,9.00,3.00,0,Mobile Payment,Greensboro
+160,2025-12-08,1003,Desk Chair,Furniture,4,159.00,95.00,0,Debit Card,Charlotte
+121,2025-08-02,1058,Pen Set,Office Supplies,5,9.00,3.00,5,Mobile Payment,Asheville
+419,2025-03-23,1085,Pen Set,Office Supplies,5,9.00,3.00,5,Mobile Payment,Raleigh
+79,2025-03-10,1119,Notebook,office supplies,5,6.00,2.00,10,Cash,Asheville
+348,2025-07-14,1059,Pen Set,Office Supplies,2,9.00,3.00,5,Cash,Raleigh
+257,2025-01-23,1091,Headphones,Electronics,5,59.00,28.00,0,Debit Card,Asheville
+473,2025-05-06,1023,Laptop,Electronics,4,799.00,530.00,0,Mobile Payment,Charlotte
+75,2025-01-24,1063,Laptop,Electronics,4,799.00,530.00,10,Credit Card,Asheville
+366,2025-09-12,1120,Pen Set,Office Supplies,1,9.00,3.00,20,Mobile Payment,Greensboro
+174,2025-11-14,1144,Laptop,Electronics,3,799.00,530.00,10,Debit Card,Charlotte
+440,2025-03-13,1053,Printer Paper,Office Supplies,2,12.00,6.00,20,Credit Card,Greensboro
+358,2025-06-03,1037,Keyboard,Electronics,4,49.00,23.00,0,Mobile Payment,Asheville
+286,2025-02-11,1012,Laptop,Electronics,5,799.00,530.00,0,Debit Card,Asheville
+214,2025-08-24,1020,Laptop,Electronics,3,799.00,530.00,10,Mobile Payment,Asheville
+287,2025-11-24,1008,Printer Paper,Office Supplies,4,12.00,6.00,15,Cash,Greensboro
+362,2025-10-28,1144,Keyboard,Electronics,2,49.00,23.00,5,Debit Card,Greensboro
+396,2025-09-24,1044,Printer Paper,Office Supplies,4,12.00,6.00,0,Debit Card,Greensboro
+392,2025-01-03,1079,Monitor,Electronics,4,189.00,115.00,0,Cash,Charlotte
+355,2025-10-13,1045,Laptop,Electronics,4,799.00,530.00,10,Mobile Payment,Charlotte
+476,2025-03-06,1069,Desk,Furniture,1,229.00,140.00,20,Credit Card,Greensboro
+359,2025-09-29,1035,Pen Set,Office Supplies,4,9.00,3.00,0,Cash,Raleigh
+386,2025-03-13,1021,Bookshelf,Furniture,5,119.00,70.00,15,Cash,Charlotte
+431,2025-01-05,1125,Desk,Furniture,2,229.00,140.00,0,Mobile Payment,Asheville
+147,2025-04-07,1062,Desk,Furniture,5,229.00,140.00,5,Debit Card,Asheville
+101,2025-11-28,1088,Pen Set,Office Supplies,1,9.00,3.00,20,Mobile Payment,Asheville
+423,2025-04-06,1094,Pen Set,Office Supplies,3,9.00,3.00,0,Mobile Payment,Charlotte
+25,2025-02-10,1022,Printer Paper,Office Supplies,4,12.00,6.00,20,Credit Card,Raleigh
+61,2025-08-29,1057,Laptop,Electronics,2,799.00,530.00,20,Mobile Payment,Greensboro
+391,2025-12-31,1040,Bookshelf,Furniture,4,119.00,70.00,0,Cash,Charlotte
+260,2025-07-23,1140,Pen Set,Office Supplies,4,9.00,3.00,0,Credit Card,Raleigh
+8,2025-10-10,1076,Monitor,Electronics,5,189.00,115.00,20,Cash,Raleigh
+356,2025-11-26,1098,Desk,Furniture,5,229.00,140.00,0,Mobile Payment,Asheville
+142,2025-05-30,1131,Water Bottle,Accessories,3,19.00,8.00,5,Mobile Payment,Asheville
+105,2025-08-19,1063,Desk Chair,Furniture,4,159.00,95.00,10,Mobile Payment,Greensboro
+447,2025-12-07,1092,Backpack,Accessories,1,39.00,18.00,20,Mobile Payment,Raleigh
+445,2025-08-20,1020,Bookshelf,Furniture,1,119.00,70.00,5,Cash,Greensboro
+122,2025-10-29,1110,Desk Chair,Furniture,3,159.00,95.00,10,Credit Card,Charlotte
+216,2025-03-29,1118,Desk,Furniture,3,229.00,140.00,0,Mobile Payment,Charlotte
+354,2025-03-15,1134,Desk Chair,Furniture,2,159.00,95.00,5,Cash,Greensboro
+41,2025-01-30,1149,Keyboard,Electronics,5,49.00,23.00,0,Cash,Charlotte
+112,2025-08-21,1070,Water Bottle,Accessories,3,19.00,8.00,0,Debit Card,Charlotte
+478,2025-09-19,1093,Notebook,Office Supplies,1,6.00,2.00,5,Debit Card,Greensboro
+223,2025-08-14,1018,Headphones,Electronics,4,59.00,28.00,5,Cash,Greensboro
+469,2025-07-23,1130,Laptop,Electronics,3,799.00,530.00,15,Mobile Payment,Asheville
+472,2025-10-28,1017,Bookshelf,Furniture,3,119.00,70.00,15,Mobile Payment,Raleigh
+8,2025-10-10,1076,Monitor,Electronics,5,189.00,115.00,20,Cash,Raleigh
+322,2025-03-22,1105,Pen Set,Office Supplies,4,9.00,3.00,5,Debit Card,Greensboro
+338,2025-02-27,1016,Printer Paper,Office Supplies,5,12.00,6.00,10,Debit Card,Raleigh
+346,2025-06-28,1031,Backpack,Accessories,2,39.00,18.00,10,Mobile Payment,Raleigh
+153,2025-11-17,1125,Desk,Furniture,5,229.00,140.00,0,Credit Card,Raleigh
+408,2025-02-07,1115,Bookshelf,Furniture,5,119.00,70.00,5,,Asheville
+24,2025-02-27,1093,Laptop,Electronics,3,799.00,530.00,0,Credit Card,Raleigh
+394,2025-02-15,1091,Laptop,Electronics,5,799.00,530.00,0,Cash,Asheville
+311,2025-09-14,1121,Bookshelf,Furniture,1,119.00,70.00,15,Debit Card,Raleigh
+225,2025-01-20,1015,Notebook,Office Supplies,3,6.00,2.00,20,Cash,Charlotte
+207,2025-03-22,1013,Headphones,Electronics,1,59.00,28.00,0,Mobile Payment,Asheville
+217,2025-08-12,1103,Keyboard,Electronics,5,49.00,23.00,0,Mobile Payment,Greensboro
+427,2025-03-02,1062,Desk,Furniture,3,229.00,140.00,0,Debit Card,Greensboro
+88,2025-05-20,1112,Keyboard,Electronics,4,49.00,23.00,0,Mobile Payment,Greensboro
+205,2025-09-29,1056,Water Bottle,Accessories,4,19.00,8.00,5,Mobile Payment,Greensboro
+27,2025-10-04,1052,Keyboard,Electronics,3,49.00,23.00,5,Cash,Asheville
+344,2025-05-27,1105,Laptop,Electronics,2,799.00,530.00,20,Debit Card,Asheville
+254,2025-12-07,1022,Headphones,Electronics,5,59.00,28.00,0,Credit Card,Charlotte
+6,2025-02-22,1024,Desk,Furniture,4,229.00,140.00,0,Cash,Greensboro
+443,2025-12-02,1033,Desk Chair,Furniture,2,159.00,95.00,0,Debit Card,Greensboro
+9,2025-02-05,1012,Water Bottle,Accessories,2,19.00,8.00,20,Cash,Charlotte
+19,2025-11-02,1120,Bookshelf,Furniture,5,119.00,70.00,0,Credit Card,Charlotte
+116,2025-10-01,1033,Water Bottle,Accessories,3,19.00,8.00,0,Credit Card,Greensboro
+42,2025-10-27,1123,Laptop,Electronics,5,799.00,530.00,20,Debit Card,Charlotte
+58,2025-10-14,1105,Desk,Furniture,5,229.00,140.00,15,Debit Card,Raleigh
+176,2025-06-05,1127,Laptop,Electronics,1,799.00,530.00,0,Debit Card,Raleigh
+195,2025-06-23,1117,Bookshelf,Furniture,4,119.00,70.00,5,Credit Card,Greensboro
+167,2025-01-18,1149,Notebook,Office Supplies,3,6.00,2.00,15,Debit Card,Charlotte
+148,2025-06-12,1122,Laptop,Electronics,4,799.00,530.00,5,Debit Card,Asheville
+452,2025-03-09,1078,Water Bottle,Accessories,2,19.00,8.00,20,Cash,Charlotte
+123,2025-11-17,1055,Keyboard,Electronics,3,49.00,23.00,15,Credit Card,Raleigh
+213,2025-10-14,1091,Pen Set,Office Supplies,1,9.00,3.00,5,Credit Card,Asheville
+409,2025-01-19,1093,Pen Set,Office Supplies,5,9.00,3.00,10,Credit Card,Charlotte
+220,2025-11-27,1038,Desk,Furniture,2,229.00,140.00,0,Debit Card,Greensboro
+140,2025-11-19,1062,Laptop,Electronics,2,799.00,530.00,0,Credit Card,Asheville
+234,2025-07-12,1085,Pen Set,Office Supplies,2,9.00,3.00,15,Credit Card,Asheville
+317,2025-03-16,1075,Desk,Furniture,1,229.00,140.00,0,Credit Card,Greensboro
+340,2025-09-19,1115,Monitor,Electronics,1,189.00,115.00,5,Debit Card,Asheville
+106,2025-09-11,1084,Laptop,Electronics,2,799.00,530.00,5,Debit Card,Greensboro
+387,2025-08-12,1060,Monitor,Electronics,1,189.00,115.00,0,Mobile Payment,Greensboro
+108,2025-04-08,1022,Pen Set,Office Supplies,2,9.00,3.00,15,Mobile Payment,Asheville
+188,2025-08-18,1093,Notebook,Office Supplies,5,6.00,2.00,10,Credit Card,Asheville
+307,2025-06-07,1007,Printer Paper,Office Supplies,5,12.00,6.00,5,Cash,Raleigh
+99,2025-12-20,1063,Printer Paper,Office Supplies,1,12.00,6.00,15,Cash,Charlotte
+13,2025-06-16,1015,Backpack,Accessories,2,39.00,18.00,20,,Greensboro
+268,2025-12-14,1041,Pen Set,Office Supplies,1,9.00,3.00,0,Mobile Payment,Charlotte
+185,2025-10-04,1065,Headphones,Electronics,2,59.00,28.00,0,Credit Card,Raleigh
+28,2025-08-20,1031,Pen Set,Office Supplies,2,9.00,3.00,0,Credit Card,Greensboro
+202,2025-10-15,1143,Bookshelf,Furniture,1,119.00,70.00,10,Cash,Charlotte
+321,2025-07-31,1085,Monitor,Electronics,4,189.00,115.00,0,Debit Card,Charlotte
+336,2025-11-07,1096,Notebook,Office Supplies,4,6.00,2.00,15,Mobile Payment,Raleigh
+390,2025-06-01,1064,Printer Paper,Office Supplies,1,12.00,6.00,0,Cash,Raleigh
+383,2025-01-24,1020,Desk Chair,Furniture,3,159.00,95.00,10,Credit Card,Raleigh
+64,2025-03-01,1067,Laptop,Electronics,2,799.00,530.00,10,Cash,Charlotte
+262,2025-07-24,1113,Bookshelf,Furniture,4,119.00,70.00,0,Debit Card,Asheville
+68,2025-02-05,1085,Bookshelf,Furniture,5,119.00,70.00,0,Credit Card,Greensboro
+3,2025-02-17,1056,Laptop,Electronics,2,799.00,530.00,10,Credit Card,Raleigh
+492,2025-02-13,1149,Water Bottle,Accessories,1,19.00,8.00,10,Debit Card,Asheville
+86,2025-12-23,1006,Printer Paper,Office Supplies,5,12.00,6.00,5,,Charlotte
+251,2025-03-04,1013,Desk Chair,Furniture,2,159.00,95.00,5,Mobile Payment,Charlotte
+360,2025-11-28,1021,Desk,Furniture,4,229.00,140.00,20,Cash,Charlotte
+353,2025-05-29,1060,Pen Set,Office Supplies,5,9.00,3.00,0,Cash,Raleigh
+172,2025-05-16,1138,Laptop,Electronics,1,799.00,530.00,5,Cash,Greensboro
+418,2025-11-28,1028,Desk,Furniture,2,229.00,140.00,15,Debit Card,Raleigh
+382,2025-02-18,1136,Printer Paper,Office Supplies,1,12.00,6.00,0,Debit Card,Asheville
+23,2025-10-04,1136,Headphones,Electronics,1,59.00,28.00,10,Cash,Asheville
+247,2025-01-15,1082,Keyboard,Electronics,1,49.00,23.00,20,Cash,Raleigh
+227,2025-11-30,1049,Printer Paper,Office Supplies,3,12.00,6.00,10,Mobile Payment,Raleigh
+264,2025-08-09,1047,Monitor,Electronics,5,189.00,115.00,0,Cash,Charlotte
+43,2025-02-11,1048,Pen Set,Office Supplies,1,9.00,3.00,10,Credit Card,Raleigh
+342,2025-05-11,1001,Bookshelf,Furniture,2,119.00,70.00,10,Credit Card,Charlotte
+312,2025-06-16,1123,Pen Set,Office Supplies,5,9.00,3.00,5,,Raleigh
+178,2025-02-20,1126,Backpack,Accessories,5,39.00,18.00,5,Cash,Charlotte
+328,2025-04-06,1004,Water Bottle,Accessories,3,19.00,8.00,20,Cash,Raleigh
+40,2025-08-05,1143,Desk Chair,Furniture,4,159.00,95.00,0,Debit Card,Greensboro
+302,2025-10-13,1094,Desk,Furniture,2,229.00,140.00,0,Mobile Payment,Charlotte
+293,2025-05-29,1099,Laptop,Electronics,5,799.00,530.00,5,Debit Card,Raleigh
+403,2025-05-30,1126,Desk,Furniture,5,229.00,140.00,20,Debit Card,Greensboro
+54,2025-06-20,1034,Laptop,Electronics,3,799.00,530.00,0,Mobile Payment,Asheville
+436,2025-07-07,1139,Pen Set,Office Supplies,1,9.00,3.00,20,Mobile Payment,Raleigh
+389,2025-07-12,1111,Pen Set,Office Supplies,2,9.00,3.00,15,Mobile Payment,Charlotte
+94,2025-04-25,1018,Desk,Furniture,1,229.00,140.00,20,Credit Card, Raleigh 
+17,2025-04-23,1036,Desk,Furniture,5,229.00,140.00,5,Credit Card,Charlotte
+201,2025-06-29,1143,Monitor,Electronics,3,189.00,115.00,0,Cash, Raleigh 
+324,2025-08-02,1046,Headphones,Electronics,1,59.00,28.00,20,Mobile Payment,Asheville
+298,2025-01-05,1028,Pen Set,Office Supplies,4,9.00,3.00,0,Cash,Greensboro
+416,2025-09-05,1090,Pen Set,Office Supplies,4,9.00,3.00,0,Mobile Payment,Asheville
+151,2025-03-21,1020,Backpack,Accessories,4,39.00,18.00,20,Cash,Greensboro
+487,2025-07-08,1127,Notebook,Office Supplies,2,6.00,2.00,15,Debit Card,Raleigh
+194,2025-02-28,1142,Water Bottle,Accessories,2,19.00,8.00,5,Mobile Payment,Raleigh
+277,2025-03-13,1061,Keyboard,Electronics,4,49.00,23.00,0,Cash,Greensboro
+115,2025-06-01,1059,Keyboard,Electronics,3,49.00,23.00,0,Cash,Charlotte
+464,2025-11-07,1131,Pen Set,Office Supplies,2,9.00,3.00,15,Mobile Payment,Greensboro
+313,2025-09-30,1088,Notebook,Office Supplies,5,6.00,2.00,0,Cash,Asheville
+326,2025-08-21,1140,Desk Chair,Furniture,5,159.00,95.00,5,Debit Card,Asheville
+250,2025-10-08,1136,Headphones,Electronics,4,59.00,28.00,0,Cash,Raleigh
+224,2025-01-29,1091,Printer Paper,Office Supplies,5,12.00,6.00,0,Cash,Asheville
+481,2025-08-30,1094,Laptop,Electronics,4,799.00,530.00,0,Debit Card,Charlotte
+70,2025-08-04,1098,Keyboard,Electronics,2,49.00,23.00,10,Cash,Asheville
+297,2025-05-25,1127,Laptop,Electronics,5,799.00,530.00,20,Mobile Payment,Greensboro
+155,2025-11-21,1026, Monitor,Electronics,4,189.00,115.00,0,Cash,Charlotte
+173,2025-07-15,1096,Printer Paper,Office Supplies,1,12.00,6.00,15,Debit Card,Asheville
+341,2025-10-16,1015,Notebook,Office Supplies,5,6.00,2.00,5,Cash,Charlotte
+404,2025-05-24,1101,Bookshelf,Furniture,3,119.00,70.00,0,Debit Card,Raleigh
+192,2025-05-21,1150,Headphones,Electronics,5,59.00,28.00,15,Cash,Asheville
+38,2025-03-27,1105,Keyboard,Electronics,4,49.00,23.00,5,Debit Card,Asheville
+187,2025-01-27,1033,Desk Chair,Furniture,4,159.00,95.00,10,Credit Card,Charlotte
+305,2025-11-12,1077,Bookshelf,Furniture,5,119.00,70.00,0,Mobile Payment,Greensboro
+57,2025-07-06,1011,Desk Chair,Furniture,3,159.00,95.00,0,Debit Card,Charlotte
+319,2025-12-23,1070,Pen Set,Office Supplies,2,9.00,3.00,0,Debit Card,Raleigh
+468,2025-01-09,1018,Monitor,Electronics,1,189.00,115.00,0,Debit Card,Charlotte
+421,2025-11-11,1051,Laptop,Electronics,4,799.00,530.00,10,Mobile Payment,Asheville
+31,2025-09-21,1061,Monitor,Electronics,3,189.00,115.00,15,Mobile Payment,Raleigh
+166,2025-12-04,1036,Backpack,Accessories,1,39.00,18.00,15,Credit Card,Greensboro
+329,2025-11-09,1104,Headphones,Electronics,4,59.00,28.00,10,Cash,Charlotte
+175,2025-08-26,1078,Backpack,Accessories,4,39.00,18.00,0,Debit Card,Charlotte
+435,2025-09-11,1141,Printer Paper,Office Supplies,5,12.00,6.00,0,Credit Card,Greensboro
+104,2025-10-31,1069,Bookshelf,Furniture,3,119.00,70.00,20,Debit Card,Charlotte
+413,2025-07-20,1119,Desk,Furniture,5,229.00,140.00,15,Debit Card,Greensboro
+1,2025-02-27,1007,Backpack,Accessories,3,39.00,18.00,0,Debit Card,Raleigh
+245,2025-04-24,1116,Monitor,Electronics,3,189.00,115.00,0,Mobile Payment,Charlotte
+405,2025-10-09,1007,Backpack,Accessories,4,39.00,18.00,15,Debit Card,Asheville
+11,2025-07-01,1054,Desk,Furniture,3,229.00,140.00,15,Credit Card,Raleigh
+334,2025-12-18,1129,Bookshelf,Furniture,3,119.00,70.00,15,Credit Card,Greensboro
+343,2025-06-26,1017,Bookshelf,Furniture,5,119.00,70.00,0,Credit Card,Asheville
+335,2025-11-11,1057,Desk,Furniture,2,229.00,140.00,0,Mobile Payment,Raleigh
+467,2025-07-18,1146,Headphones,Electronics,4,59.00,28.00,0,Debit Card,Asheville
+20,2025-10-02,1069,Backpack,Accessories,3,39.00,18.00,0,Cash,Asheville
+252,2025-09-13,1138,Monitor,Electronics,1,189.00,115.00,15,Debit Card,Raleigh
+456,2025-01-05,1088,Laptop,Electronics,1,799.00,530.00,20,Mobile Payment,Raleigh
+159,2025-03-15,1060,Printer Paper,Office Supplies,4,12.00,6.00,15,Cash,Asheville
+278,2025-10-10,1034,Notebook,Office Supplies,5,6.00,2.00,0,Credit Card,Greensboro
+253,2025-08-08,1001,Desk Chair,Furniture,5,159.00,95.00,0,Debit Card,Asheville
+97,2025-11-07,1030,Printer Paper,Office Supplies,2,12.00,6.00,0,Credit Card,Charlotte
+320,2025-12-09,1136,Laptop,Electronics,2,799.00,530.00,15,Debit Card,Charlotte
+73,2025-02-13,1073,Backpack,Accessories,5,39.00,18.00,15,Cash,Charlotte
+289,2025-08-14,1107,Headphones,Electronics,4,59.00,28.00,5,Debit Card,Greensboro
+291,2025-07-09,1132,Headphones,Electronics,5,59.00,28.00,0,Cash,Raleigh
+181,2025-05-22,1049,Bookshelf,furniture,1,119.00,70.00,20,Mobile Payment,Charlotte
+15,2025-09-13,1102,Backpack,Accessories,4,39.00,18.00,0,Cash,Raleigh
+303,2025-01-20,1036,Laptop,Electronics,3,799.00,530.00,20,Mobile Payment,Asheville
+345,2025-07-15,1115,Desk,Furniture,4,229.00,140.00,5,Credit Card,Raleigh
+163,2025-07-03,1148,Printer Paper,Office Supplies,3,12.00,6.00,15,Cash,Charlotte
+304,2025-11-07,1132,Headphones,Electronics,2,59.00,28.00,0,Cash,Raleigh
+122,2025-10-29,1110,Desk Chair,Furniture,3,159.00,95.00,10,Credit Card,Charlotte
+91,2025-08-08,1035,Backpack,Accessories,4,39.00,18.00,0,Credit Card,Greensboro
+398,2025-08-04,1077,Desk Chair,Furniture,4,159.00,95.00,20,Credit Card,Greensboro
+397,2025-05-18,1127,Desk Chair,Furniture,2,159.00,95.00,0,Debit Card,Asheville
+475,2025-09-12,1089,Headphones,Electronics,5,59.00,28.00,10,Cash,Raleigh
+295,2025-08-28,1128,Pen Set,Office Supplies,3,9.00,3.00,5,Credit Card,Charlotte
+351,2025-12-11,1013,Printer Paper,Office Supplies,2,12.00,6.00,15,Credit Card,Asheville
+29,2025-10-29,1142,Laptop,Electronics,2,799.00,530.00,10,Debit Card,Charlotte
+274,2025-03-04,1035,Keyboard,Electronics,1,49.00,23.00,5,Debit Card,Asheville
+137,2025-01-01,1139,Pen Set,Office Supplies,4,9.00,3.00,5,Credit Card,Raleigh
+124,2025-03-30,1142,Keyboard,Electronics,1,49.00,23.00,0,Credit Card,Asheville
+337,2025-12-15,1021,Keyboard,Electronics,5,49.00,23.00,5,Cash,Charlotte
+127,2025-10-29,1051,Backpack,Accessories,4,39.00,18.00,0,Debit Card,Raleigh
+52,2025-05-25,1054,Desk Chair,Furniture,3,159.00,95.00,0,Cash,Asheville
+82,2025-08-14,1020,Desk Chair,Furniture,3,159.00,95.00,0,Cash,Greensboro
+120,2025-03-18,1145,Headphones,Electronics,3,59.00,28.00,0,Debit Card,Charlotte
+300,2025-05-28,1019,Pen Set,Office Supplies,4,9.00,3.00,10,Mobile Payment,Greensboro
+466,2025-11-23,1019,Notebook,Office Supplies,5,6.00,2.00,0,Cash,Greensboro
+272,2025-02-28,1007,Keyboard,Electronics,2,49.00,23.00,5,Mobile Payment,Charlotte
+242,2025-09-15,1136,Bookshelf,Furniture,4,119.00,70.00,0,Debit Card,Raleigh
+30,2025-12-29,1016,Monitor,Electronics,2,189.00,115.00,0,Credit Card,Greensboro
+377,2025-02-19,1135,Monitor,Electronics,2,189.00,115.00,0,Debit Card,Greensboro
+402,2025-11-05,1052,Desk,Furniture,4,229.00,140.00,0,Debit Card,Asheville
+113,2025-04-09,1081,Water Bottle,Accessories,1,19.00,8.00,15,Debit Card,Raleigh
+306,2025-01-09,1095,Notebook,Office Supplies,3,6.00,2.00,15,Credit Card,Asheville
+164,2025-07-22,1071,Backpack,Accessories,1,39.00,18.00,10,Credit Card,Asheville
+14,2025-05-18,1017,Bookshelf,Furniture,2,119.00,70.00,10,Cash,Raleigh
+93,2025-08-04,1065,Desk Chair,Furniture,1,159.00,95.00,5,Credit Card,Charlotte
+139,2025-10-09,1034,Desk Chair,Furniture,3,159.00,95.00,5,Mobile Payment,Charlotte
+199,2025-12-07,1109,Desk,Furniture,1,229.00,140.00,0,Cash,Greensboro
+165,2025-04-28,1091,Desk Chair,Furniture,2,159.00,95.00,15,Debit Card,Greensboro
+258,2025-09-03,1047,Water Bottle,Accessories,2,19.00,8.00,0,Mobile Payment,Charlotte
+290,2025-03-15,1081,Printer Paper,Office Supplies,3,12.00,6.00,15,Cash,Asheville
+177,2025-08-21,1095,Bookshelf,Furniture,5,119.00,70.00,5,Debit Card,Asheville
+249,2025-11-12,1002,Notebook,Office Supplies,1,6.00,2.00,0,Cash,Raleigh
+368,2025-05-14,1142,Laptop,Electronics,5,799.00,530.00,10,Mobile Payment,Greensboro
+380,2025-07-27,1098,Monitor,Electronics,4,189.00,115.00,10,Mobile Payment,Charlotte
+491,2025-04-29,1134,Laptop,Electronics,4,799.00,530.00,15,Cash,Asheville
+401,2025-08-14,1086,Desk,Furniture,4,229.00,140.00,20,Debit Card, Greensboro 
+10,2025-02-21,1098,Keyboard,Electronics,3,49.00,23.00,5,Cash,Raleigh
+279,2025-09-03,1135,Bookshelf,Furniture,4,119.00,70.00,20,Mobile Payment,Charlotte
+429,2025-04-06,1125,Bookshelf,Furniture,5,119.00,70.00,15,Debit Card,Raleigh
+448,2025-04-19,1127,Bookshelf,Furniture,3,119.00,70.00,0,Cash,Greensboro
+270,2025-03-20,1116,Printer Paper,Office Supplies,3,12.00,6.00,0,Mobile Payment,Charlotte
+330,2025-12-09,1025,Bookshelf,Furniture,2,119.00,70.00,0,Mobile Payment,Greensboro
+103,2025-09-25,1070,Headphones,Electronics,5,59.00,28.00,20,Mobile Payment,Asheville
+215,2025-11-24,1107,Water Bottle,Accessories,3,19.00,8.00,0,Mobile Payment,Charlotte
+71,2025-01-01,1078,Pen Set,Office Supplies,3,9.00,3.00,0,Mobile Payment,Greensboro
+197,2025-02-13,1024,Monitor,Electronics,4,189.00,115.00,0,Cash,Raleigh
+393,2025-02-14,1048,Headphones,Electronics,4,59.00,28.00,5,Mobile Payment,Charlotte
+45,2025-12-03,1150,Bookshelf,Furniture,5,119.00,70.00,10,Cash,Greensboro
+470,2025-07-25,1022,Water Bottle,Accessories,5,19.00,8.00,10,Debit Card,Greensboro
+246,2025-09-15,1096,Bookshelf,Furniture,2,119.00,70.00,5,Credit Card,Greensboro
+449,2025-10-23,1034,Pen Set,Office Supplies,5,9.00,3.00,20,Mobile Payment,Greensboro
+211,2025-04-19,1036,Desk Chair,Furniture,3,159.00,95.00,0,Cash,Charlotte
+256,2025-02-04,1089,Desk,Furniture,2,229.00,140.00,15,Credit Card,Greensboro
+152,2025-12-21,1102,Printer Paper,Office Supplies,1,12.00,6.00,20,Cash,Asheville
+332,2025-06-04,1150,Desk,Furniture,5,229.00,140.00,0,Cash,Greensboro
+126,2025-05-25,1117,Water Bottle,Accessories,1,19.00,8.00,15,Debit Card,Greensboro
+316,2025-05-21,1074,Pen Set,Office Supplies,1,9.00,3.00,10,Mobile Payment,Asheville
+318,2025-12-02,1066,Notebook,Office Supplies,4,6.00,2.00,0,Debit Card,Greensboro
+315,2025-12-27,1054,Desk Chair,Furniture,4,159.00,95.00,0,Mobile Payment,Greensboro
+18,2025-03-20,1041,Monitor,Electronics,4,189.00,115.00,10,Credit Card,Asheville
+77,2025-05-05,1038,Bookshelf,Furniture,1,119.00,70.00,20,Credit Card,Asheville
+229,2025-05-07,1113,Laptop,Electronics,4,799.00,530.00,10,Debit Card,Greensboro
+144,2025-05-22,1107,Monitor,Electronics,3,189.00,115.00,20,Cash,Charlotte
+141,2025-04-26,1030,Monitor,Electronics,4,189.00,115.00,0,Debit Card,Asheville
+96,2025-04-22,1120,Printer Paper,Office Supplies,3,12.00,6.00,20,Cash,Raleigh
+110,2025-04-24,1104,Desk Chair,Furniture,2,159.00,95.00,0,Cash,Asheville
+182,2025-04-19,1006,Backpack,Accessories,1,39.00,18.00,20,Cash,Raleigh
+89,2025-12-14,1104,Backpack,Accessories,2,39.00,18.00,20,Mobile Payment,Raleigh
+219,2025-11-21,1030,Pen Set,Office Supplies,5,9.00,3.00,10,Debit Card,Greensboro
+350,2025-04-16,1018,Keyboard,Electronics,1,49.00,23.00,10,Credit Card,Asheville
+196,2025-06-10,1066,Bookshelf,Furniture,3,119.00,70.00,0,Mobile Payment,Charlotte
+455,2025-04-20,1123,Laptop,Electronics,1,799.00,530.00,0,Debit Card,Asheville
+255,2025-08-29,1012,Bookshelf,Furniture,4,119.00,70.00,0,Cash,Charlotte
+463,2025-11-04,1073,Pen Set,Office Supplies,1,9.00,3.00,20,Cash,Raleigh
+371,2025-03-28,1091,Notebook,Office Supplies,2,6.00,2.00,0,Mobile Payment,Raleigh
+222,2025-10-24,1115,Printer Paper,Office Supplies,5,12.00,6.00,15,Cash,Greensboro
+294,2025-10-23,1081,Desk,Furniture,2,229.00,140.00,20,Debit Card,Asheville
+87,2025-06-02,1100,Desk,Furniture,4,229.00,140.00,10,Debit Card,Asheville
+461,2025-02-21,1036,Monitor,Electronics,1,189.00,115.00,10,Mobile Payment,Greensboro
+446,2025-09-07,1084,Notebook,Office Supplies,5,6.00,2.00,0,Credit Card,Asheville
+22,2025-06-02,1130,Backpack,accessories,5,39.00,18.00,0,Debit Card,Greensboro
+441,2025-05-24,1138,Pen Set,Office Supplies,2,9.00,3.00,0,Cash,Greensboro
+170,2025-06-23,1030,Water Bottle,Accessories,4,19.00,8.00,0,Debit Card,Raleigh
+48,2025-11-15,1145,Notebook,Office Supplies,1,6.00,2.00,0,Debit Card,Greensboro
+66,2025-09-19,1030,Printer Paper,Office Supplies,4,12.00,6.00,10,Debit Card,Greensboro
+415,2025-03-14,1090,Water Bottle,Accessories,3,19.00,8.00,0,Mobile Payment,Raleigh
+228,2025-08-19,1027,Laptop,Electronics,3,799.00,530.00,15,Credit Card,Raleigh
+471,2025-06-08,1021,Monitor,Electronics,5,189.00,115.00,0,Debit Card,Greensboro
+434,2025-05-21,1058,Laptop,Electronics,5,799.00,530.00,0,Debit Card,Asheville
+34,2025-07-30,1120,Bookshelf,Furniture,1,119.00,70.00,15,Credit Card,Charlotte
+12,2025-05-06,1042,Pen Set,Office Supplies,4,9.00,3.00,5,Cash,Raleigh
+39,2025-03-26,1098,Laptop,Electronics,1,799.00,530.00,5,Cash,Asheville
+417,2025-02-04,1077,Desk,Furniture,1,229.00,140.00,20,Credit Card,Charlotte
+133,2025-11-30,1114,Pen Set,Office Supplies,3,9.00,3.00,0,Mobile Payment,Asheville
+301,2025-12-15,1031,Printer Paper,Office Supplies,2,12.00,6.00,0,Mobile Payment,Greensboro
+299,2025-07-07,1012,Bookshelf,furniture,4,119.00,70.00,0,Debit Card,Greensboro
+44,2025-03-03,1146,Bookshelf,Furniture,2,119.00,70.00,10,Credit Card,Charlotte
+331,2025-01-04,1067, Keyboard,Electronics,4,49.00,23.00,0,Mobile Payment,Greensboro
+323,2025-05-27,1016,Desk,Furniture,1,229.00,140.00,15,Debit Card,Charlotte
+479,2025-05-11,1027,Headphones,Electronics,5,59.00,28.00,15,Credit Card,Raleigh
+191,2025-08-16,1019,Water Bottle,Accessories,1,19.00,8.00,0,Debit Card,Charlotte
+206,2025-07-09,1080,Headphones,Electronics,3,59.00,28.00,20,Credit Card,Charlotte
+422,2025-12-27,1055,Laptop,Electronics,2,799.00,530.00,0,Credit Card,Charlotte
+102,2025-08-10,1093,Monitor,Electronics,4,189.00,115.00,15,Debit Card,Asheville
+67,2025-12-29,1112,Laptop,Electronics,1,799.00,530.00,10,Debit Card,Greensboro
+114,2025-09-05,1071,Keyboard,Electronics,5,49.00,23.00,20,Cash,Charlotte
+400,2025-03-11,1078,Monitor,Electronics,1,189.00,115.00,5,Cash,Asheville
+426,2025-12-28,1077,Backpack,Accessories,5,39.00,18.00,10,Credit Card,Raleigh
+32,2025-03-09,1147,Pen Set,Office Supplies,5,9.00,3.00,5,Debit Card, Asheville 
+7,2025-05-16,1012,Printer Paper,Office Supplies,4,12.00,6.00,10,Credit Card,Asheville
+63,2025-05-23,1018,Desk,Furniture,3,229.00,140.00,0,Mobile Payment,Greensboro
+72,2025-08-15,1114,Notebook,Office Supplies,2,6.00,2.00,10,Mobile Payment,Raleigh
+407,2025-06-05,1062,Backpack,Accessories,3,39.00,18.00,15,Debit Card,Asheville
+412,2025-09-23,1143,Pen Set,Office Supplies,5,9.00,3.00,15,Debit Card,Asheville
+53,2025-01-27,1024,Desk Chair,Furniture,4,159.00,95.00,20,Cash,Charlotte
+237,2025-02-21,1130,Desk Chair,Furniture,5,159.00,95.00,20,Credit Card,Greensboro
+49,2025-06-28,1018,Headphones,Electronics,2,59.00,28.00,0,Cash,Raleigh
+465,2025-01-28,1062,Backpack,Accessories,4,39.00,18.00,5,Credit Card,Raleigh
+282,2025-03-20,1078,Pen Set,Office Supplies,2,9.00,3.00,0,Cash,Raleigh
+384,2025-01-09,1054,Desk,Furniture,5,229.00,140.00,0,Mobile Payment,Charlotte
+285,2025-10-25,1040,Printer Paper,Office Supplies,2,12.00,6.00,15,Cash,Charlotte
+488,2025-07-29,1007,Laptop,Electronics,2,799.00,530.00,10,Cash,Charlotte
+438,2025-06-28,1023,Desk Chair,Furniture,4,159.00,95.00,20,Credit Card,Raleigh
+208,2025-11-07,1114,Notebook,Office Supplies,4,6.00,2.00,0,Debit Card,Charlotte
+16,2025-10-15,1138,Keyboard,Electronics,3,49.00,23.00,15,Mobile Payment,Asheville
+90,2025-10-01,1007,Printer Paper,Office Supplies,4,12.00,6.00,10,Credit Card,Charlotte
+420,2025-11-19,1048,Bookshelf,Furniture,2,119.00,70.00,15,Mobile Payment,Asheville
+134,2025-08-29,1090,Monitor,Electronics,4,189.00,115.00,0,Cash,Charlotte
+154,2025-12-17,1074,Backpack,Accessories,2,39.00,18.00,15,Credit Card,Asheville
+347,2025-04-25,1001,Water Bottle,Accessories,1,19.00,8.00,0,Mobile Payment,Asheville
+26,2025-12-04,1122,Headphones,Electronics,5,59.00,28.00,0,Cash,Asheville
+263,2025-09-12,1095,Water Bottle,Accessories,5,19.00,8.00,0,Credit Card,Asheville
+203,2025-05-20,1080,Headphones,Electronics,3,59.00,28.00,0,Credit Card,Raleigh
+183,2025-10-17,1053,Headphones,Electronics,1,59.00,28.00,20,Debit Card,Raleigh
+128,2025-03-14,1019,Desk Chair,Furniture,1,159.00,95.00,0,Cash,Greensboro
+365,2025-08-27,1137,Bookshelf,Furniture,3,119.00,70.00,0,Cash,Greensboro
+482,2025-12-02,1108,Pen Set,Office Supplies,2,9.00,3.00,0,Debit Card,Asheville
+76,2025-11-19,1148,Bookshelf,Furniture,2,119.00,70.00,15,Mobile Payment,Asheville
+168,2025-06-17,1107,Desk Chair,Furniture,2,159.00,95.00,0,Debit Card,Greensboro
+439,2025-10-29,1090,Keyboard,Electronics,5,49.00,23.00,15,Mobile Payment,Raleigh
+428,2025-03-14,1131,Water Bottle,Accessories,4,19.00,8.00,5,Debit Card,Asheville
+111,2025-09-29,1089,Pen Set,Office Supplies,4,9.00,3.00,15,Cash,Greensboro
+21,2025-08-21,1001,Headphones,Electronics,3,59.00,28.00,10,Debit Card,Charlotte
+309,2025-05-05,1009,Backpack,Accessories,5,39.00,18.00,15,Credit Card,Raleigh
+357,2025-06-03,1097,Headphones,Electronics,2,59.00,28.00,20,Mobile Payment,Raleigh
+361,2025-04-08,1014,Pen Set,Office Supplies,3,9.00,3.00,5,Credit Card,Charlotte
+424,2025-12-10,1126,Desk Chair,Furniture,5,159.00,95.00,15,Cash,Asheville
+156,2025-06-16,1015,Laptop,Electronics,3,799.00,530.00,0,Cash,Asheville
+352,2025-04-30,1139,Notebook,Office Supplies,2,6.00,2.00,20,Credit Card,Raleigh
+414,2025-09-05,1027,Laptop,Electronics,3,799.00,530.00,5,Credit Card,Charlotte
+81,2025-05-13,1064,Notebook,Office Supplies,3,6.00,2.00,20,Mobile Payment,Raleigh
+47,2025-11-27,1077,Backpack,Accessories,4,39.00,18.00,0,Credit Card,Charlotte
+493,2025-10-31,1146,Monitor,Electronics,1,189.00,115.00,5,Debit Card,Raleigh
+437,2025-02-22,1064,Bookshelf,Furniture,3,119.00,70.00,20,Credit Card,Asheville
+136,2025-02-15,1081,Notebook,Office Supplies,3,6.00,2.00,0,Credit Card,Asheville
+238,2025-03-09,1097,Printer Paper,Office Supplies,2,12.00,6.00,0,Debit Card,Raleigh
+158,2025-02-10,1098,Headphones,Electronics,5,59.00,28.00,15,Debit Card,Asheville
+232,2025-05-10,1039,Desk Chair,Furniture,3,159.00,95.00,0,Debit Card,Greensboro
+107,2025-06-24,1072,Desk Chair,Furniture,5,159.00,95.00,15,Cash,Charlotte
+395,2025-05-30,1106,Laptop,Electronics,4,799.00,530.00,20,Credit Card,Raleigh
+184,2025-06-18,1038,Keyboard,Electronics,5,49.00,23.00,0,Cash,Raleigh
+275,2025-12-16,1082,Monitor,Electronics,3,189.00,115.00,15,Credit Card,Greensboro
+62,2025-04-27,1058,Desk Chair,Furniture,1,159.00,95.00,15,Debit Card,Asheville
+209,2025-08-09,1029,Desk,Furniture,3,229.00,140.00,15,Mobile Payment,Greensboro
+161,2025-06-26,1077,Notebook,Office Supplies,4,6.00,2.00,15,Cash,Asheville
+239,2025-08-13,1012,Water Bottle,Accessories,4,19.00,8.00,0,Debit Card,Asheville
+231,2025-11-28,1086,Backpack,Accessories,1,39.00,18.00,0,,Asheville
+85,2025-08-27,1107,Pen Set,Office Supplies,1,9.00,3.00,0,Mobile Payment,Asheville
+55,2025-01-05,1029,Pen Set,Office Supplies,1,9.00,3.00,15,Debit Card,Charlotte
+80,2025-09-16,1110,Printer Paper,Office Supplies,5,12.00,6.00,5,Debit Card,Asheville
